@@ -1,0 +1,50 @@
+# Downloaded model files and Windows redistributables
+/weights/
+/runtime/
+*.onnx
+*.safetensors
+*.part
+*.zip
+
+# Python and developer tools
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.coverage
+build/
+dist/
+*.egg-info/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Generated speech, local recordings and optional evaluation models
+*.wav
+!/Audio/Banh-mi-7142.wav
+!/Audio/So-sanh.wav
+!/Audio/Vvoice-7149.wav
+!/Audio/Vvoice-An-Goc.wav
+!/Audio/Vvoice-An.wav
+!/Audio/Vvoice-Lam.wav
+!/Audio/Vvoice-So-Sanh.wav
+!/Audio/AB/Z[AO]_[0-7]_1623.wav
+/outputs/
+/new-profiles/
+/raw/
+/scores/
+/asr/
+/accent/
+/quality/
+/verify/
+*.log
+
+# Local credentials
+.env
+.env.*
+*.pem
+*.key

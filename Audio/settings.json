@@ -1,0 +1,123 @@
+{
+  "Vvoice-7149": {
+    "parts": [
+      0.11,
+      {
+        "seed": 7149,
+        "carrier": "tb",
+        "theta": 0.5042961898808378,
+        "shape": 0.7292625806466354,
+        "noise_seed": 245978312,
+        "text": "Hồi nhỏ anh cứ tưởng, lớn lên là muốn đi đâu thì đi.",
+        "take": 1,
+        "decoder": 1796
+      },
+      0.34,
+      {
+        "seed": 7149,
+        "carrier": "tb",
+        "theta": 0.5042961898808378,
+        "shape": 0.7292625806466354,
+        "noise_seed": 245978312,
+        "text": "Giờ á, được về nhà ăn cơm là vui rồi.",
+        "take": 1,
+        "decoder": 1796
+      },
+      0.24
+    ],
+    "seconds": 5.97,
+    "p10": 96.57,
+    "f0": 113.91,
+    "p90": 142.28,
+    "st": 6.71,
+    "coverage": 0.568
+  },
+  "Banh-mi-7142": {
+    "parts": [
+      0.12,
+      {
+        "seed": 7142,
+        "carrier": "tg",
+        "theta": 0.577183788311252,
+        "shape": 0.6533431003856767,
+        "noise_seed": 1338281375,
+        "text": "Ủa, em mua bánh mì hồi nào vậy?",
+        "take": 1,
+        "decoder": 1796
+      },
+      0.2,
+      {
+        "seed": 7142,
+        "carrier": "tg",
+        "theta": 0.577183788311252,
+        "shape": 0.6533431003856767,
+        "noise_seed": 1338281375,
+        "text": "Anh cũng mới chạy ra đầu hẻm mua cho em một ổ nè.",
+        "take": 1,
+        "decoder": 1796
+      },
+      0.37,
+      {
+        "seed": 7142,
+        "carrier": "tg",
+        "theta": 0.577183788311252,
+        "shape": 0.6533431003856767,
+        "noise_seed": 1338281375,
+        "text": "Vậy là mai khỏi lo ăn sáng rồi.",
+        "take": 2,
+        "decoder": 1969
+      },
+      0.17
+    ],
+    "seconds": 7.82,
+    "p10": 100.51,
+    "f0": 125.94,
+    "p90": 169.4,
+    "st": 9.04,
+    "coverage": 0.614
+  },
+  "So-sanh": {
+    "parts": [
+      0.12,
+      {
+        "seed": 7149,
+        "carrier": "tb",
+        "theta": 0.5042961898808378,
+        "shape": 0.7292625806466354,
+        "noise_seed": 245978312,
+        "text": "Chiều nay tan làm, mình ghé qua chợ mua đồ nấu cơm nha.",
+        "take": 0,
+        "decoder": 1623
+      },
+      0.57,
+      {
+        "seed": 7142,
+        "carrier": "tg",
+        "theta": 0.577183788311252,
+        "shape": 0.6533431003856767,
+        "noise_seed": 1338281375,
+        "text": "Chiều nay tan làm, mình ghé qua chợ mua đồ nấu cơm nha.",
+        "take": 0,
+        "decoder": 1623
+      },
+      0.57,
+      {
+        "seed": 7162,
+        "carrier": "wc",
+        "theta": 0.7666195443264301,
+        "shape": 0.40841708956974976,
+        "noise_seed": 1949603660,
+        "text": "Chiều nay tan làm, mình ghé qua chợ mua đồ nấu cơm nha.",
+        "take": 0,
+        "decoder": 1623
+      },
+      0.21
+    ],
+    "seconds": 11.309958333333332,
+    "p10": 87.63,
+    "f0": 110.14,
+    "p90": 136.85,
+    "st": 7.72,
+    "coverage": 0.606
+  }
+}

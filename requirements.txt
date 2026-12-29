@@ -1,0 +1,17 @@
+# Minimal Python 3.12 environment for Vvoice (CPU synthesis only).
+# Install with pip install --no-deps -r requirements.txt
+numpy==2.3.5
+vieneu==3.9.2
+sea-g2p==0.13.1
+onnxruntime==1.32.0
+tokenizers==0.23.3
+soxr==1.2.0
+kaldi-native-fbank==1.24.0
+soundfile==0.14.0
+cffi==2.1.0
+pycparser==3.12
+typing_extensions==4.16.0
+packaging==26.4
+protobuf==7.37.1
+flatbuffers==26.12.11
+pyyaml==6.0.5

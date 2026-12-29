@@ -1,0 +1,38 @@
+[
+  {
+    "seed": 93559,
+    "name": "An · Mượt",
+    "note": "Kể chuyện",
+    "family": "smooth"
+  },
+  {
+    "seed": 93559,
+    "name": "An · Gốc",
+    "note": "Rõ nhịp",
+    "family": "new"
+  },
+  {
+    "seed": 93535,
+    "name": "Lâm",
+    "note": "Trầm, liền hơi",
+    "family": "new"
+  },
+  {
+    "seed": 7149,
+    "name": "Ấm nhẹ",
+    "note": "Vvoice Classic",
+    "family": "classic"
+  },
+  {
+    "seed": 7142,
+    "name": "Linh hoạt",
+    "note": "Vvoice Classic",
+    "family": "classic"
+  },
+  {
+    "seed": 7162,
+    "name": "Trầm sâu",
+    "note": "Vvoice Classic",
+    "family": "classic"
+  }
+]

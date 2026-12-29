@@ -1,0 +1,76 @@
+<!doctype html><html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vvoice · Giọng Việt</title>
+<style>:root{--bg:#efefe8;--ink:#172f29;--muted:#5d6e66;--line:#d8dfd7;--primary:#194c40;--mint:#d4f2bb}*{box-sizing:border-box}body{margin:0;background:var(--bg);font:16px/1.5 "Segoe UI",Arial,sans-serif;color:var(--ink)}main{max-width:910px;width:92%;margin:auto;padding:0 0 36px}header,.row,.brand{display:flex;align-items:center;gap:10px}.row{flex-wrap:wrap}.spread,header{justify-content:space-between}header{padding:23px 0}.brand{font-size:26px;font-weight:700;letter-spacing:-1px}.sig{width:35px;height:35px;border-radius:50%;background:repeating-radial-gradient(ellipse at 25% 83%,#22574a 0px 3px,#e3f5d6 3.5px 4.5px)}small,footer,#status,#desc{font-size:13px;color:var(--muted)}header small,.tag{font-size:11px;font-weight:650;letter-spacing:1.5px}.intro{position:relative;overflow:hidden;padding:30px 34px;background:#153e35;color:white;border-radius:19px;isolation:isolate}.intro:after{content:"";position:absolute;inset:0 0 0 35%;z-index:-1;background:repeating-radial-gradient(ellipse at 102% -17%,transparent 0px 9px,#b3ec926e 10px 10.5px,transparent 11px 16px);mask-image:linear-gradient(90deg,transparent 10%,black)}h1,h2,h3,p{margin:0}h1{font:500 clamp(32px,5vw,48px)/1.17 Georgia,serif;letter-spacing:-1.35px;margin:12px 0}h2{font-size:22px;letter-spacing:-.6px}.intro p{max-width:580px;color:#d8eae2}.tag{color:var(--mint)}section,details{background:#fffffb;border-radius:18px;padding:24px;margin-top:16px;border:1px solid var(--line)}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(127px,1fr));gap:12px;margin:14px 0 21px}.grid button{display:grid;gap:3px;justify-items:start;padding:15px}.grid b{font-size:17px}.grid small{font-weight:400}.columns{display:grid;grid-template-columns:1.3fr 1fr;gap:18px;margin:18px 0 14px}input,textarea,select,button,.button{font:inherit;color:inherit;border-radius:11px;background:white;border:1px solid #cdd6cf;padding:11px 13px;min-width:0}input,textarea,select{display:block;font-weight:400;width:100%}textarea{margin:9px 0;resize:vertical}button,.button{font-weight:600;font-size:14px;cursor:pointer;text-decoration:none;display:inline-flex;gap:9px;align-items:center;justify-content:center}button:hover,.button:hover{background:#ebf6e4}button.active{background:#ecf8e6;border-color:#487761;box-shadow:0 0 0 1px #487761}button.dark{background:var(--primary);color:white;border-color:transparent;padding:13px 20px}button.dark:hover{background:#2f6856}button.lite{border:0;background:transparent;color:#366253;padding:8px}button.lite:hover{background:#edf6e8}button:disabled{opacity:.53;cursor:wait}button:focus-visible,.button:focus-visible{outline:3px solid #eba55c}label{display:grid;gap:7px;font-weight:600;font-size:14px}.columns input{flex:1;min-width:85px}audio{width:100%;display:block;margin:12px 0}#status{margin-top:12px}details{padding:18px 24px}summary{cursor:pointer;font-weight:600}details p{font-size:14px;line-height:1.65;margin-top:12px;color:#455950}footer{text-align:center;padding-top:24px}[hidden]{display:none!important}
+@media(max-width:630px){.columns{grid-template-columns:1fr;gap:12px}.grid{grid-template-columns:1fr 1fr;gap:9px}.intro,section,details{padding:18px}.intro p{font-size:14px}.brand{font-size:24px}.intro:after{opacity:.38}header{padding:15px 0}header small{letter-spacing:.7px;font-size:10px}}
+.grid small{font-size:12px}.grid button{padding:13px}.grid button.active small{color:#285538}.grid{gap:8px;margin-bottom:12px}.formrow{display:grid;grid-template-columns:1.15fr 1fr 1fr;gap:14px;margin:18px 0 10px}.options{display:flex;flex-wrap:wrap;gap:10px}.options label{flex:1;min-width:200px}textarea{line-height:1.7;font-size:17px}#help{display:block;margin:6px 0 18px}#out{margin-top:17px;border-top:1px solid var(--line)}#desc{overflow-wrap:anywhere}.grid button>b{font-weight:600}.intro{padding:25px 30px}#status[role=status]{min-height:20px}.grid small{white-space:normal;text-align:left}
+@media(max-width:700px){.formrow{grid-template-columns:1fr 1fr}.formrow label:first-child{grid-column:span 2}.grid{grid-template-columns:repeat(2,1fr)}.intro{padding:21px}.row.spread{gap:8px}.options label{min-width:170px}}
+</style>
+<main><header><div class="brand"><span class="sig"></span>Vvoice</div><small>TẠO GIỌNG &nbsp; / &nbsp; NGOẠI TUYẾN</small></header>
+<div class="intro"><span class="tag">TIẾNG VIỆT &nbsp; · &nbsp; 48 kHz</span><h1>Một giọng kể riêng</h1><p>Chọn một giọng đã thử hoặc tạo giọng mới từ một con số. Giữ số đó để đọc tiếp bằng cùng màu giọng.</p></div>
+<section><div class="row spread"><h2>Chọn giọng</h2><button class="lite" id="shuffle">Tạo seed mới</button></div>
+<div class="grid" id="names"></div>
+<div class="formrow"><label>Cách tạo giọng<select id="family"><option value="smooth">Vvoice · Mượt</option><option value="new">Vvoice · Tự tạo mẫu</option><option value="classic">Vvoice Classic</option></select></label><label>Seed giọng<input type="number" min="0" max="4294967295" id="seed"></label><label>Seed cách đọc<input type="number" min="0" max="4294967295" id="take" value="1623"></label></div>
+<small id="help"></small>
+<div class="row spread"><strong>Nội dung</strong><button id="next" class="lite">Đổi đoạn mẫu</button></div>
+<textarea id="txt" maxlength="1200" rows="4" aria-label="Nội dung cần đọc"></textarea>
+<div class="row spread"><small id="count"></small><button id="run" class="dark">Tạo bản đọc</button></div>
+<div id="status" role="status">Sẵn sàng. Giọng được tạo trên CPU của máy bạn.</div>
+<div id="out" hidden><audio id="sound" controls></audio><div class="row spread"><span id="desc"></span><a id="save" class="button">Tải WAV</a></div></div>
+</section>
+<details><summary>Nhịp đọc và cách chọn lượt</summary>
+<div class="options" style="margin-top:15px"><label>Số lượt mỗi cụm<select id="takes"><option value="1">Một lượt</option><option value="2">Hai lượt · chọn tự động</option></select></label><label>Độ ngẫu nhiên<select id="temp"><option value="0.705">0,705 · Mặc định</option><option value="0.72">0,72 · Biến thiên hơn</option><option value="0.68">0,68 · Ít biến thiên hơn</option></select></label></div>
+<p>Xuống dòng để nghỉ lâu hơn. Dấu phẩy giúp giọng ngắt nhẹ ở giữa ý. Câu dài được tách thành cụm. Bạn có thể chèn [cười], [thở dài] hoặc [hắng giọng] vào đúng chỗ muốn thử.</p>
+<p>Chế độ hai lượt ưu tiên màu giọng ổn định, tránh khoảng lặng dài bất thường. Máy cần thêm thời gian và vẫn có thể đọc sai chữ. Đổi seed cách đọc nếu bạn muốn thử ngữ điệu khác.</p></details>
+<details><summary>Giọng được tạo ra như thế nào?</summary><p>Vvoice tự tạo một vector 192 chiều, đọc thử một câu rồi dùng chính tiếng vừa sinh để định hình giọng. Các seed đã chọn được lưu sẵn, còn seed mới cần thêm một lượt tạo mẫu ở lần đầu. Chế độ Mượt dùng một câu trung gian sinh từ hai giọng nhân tạo để lấy nhịp, sau đó quay về đúng vector giọng đã chọn. Cách đọc này cũng có thể làm đổi giọng vùng miền. Vvoice Classic giữ cách tạo từ mười cấu hình cũ.</p><p>Ứng dụng không cần thu âm. Seed bất kỳ có thể cho giọng nam hoặc nữ, khác vùng và đôi khi đọc chưa rõ. Giọng tổng hợp có thể vô tình giống một người thật.</p></details>
+<footer>VieNeu v3 Turbo &nbsp; · &nbsp; ONNX Runtime &nbsp; · &nbsp; WAV 24 bit</footer></main>
+<script>
+const cfg=/*DATA*/null, $=id=>document.getElementById(id);
+const samples=[
+"Em còn nhớ cái quán nhỏ ở góc đường không? Hồi đó, hai đứa mình gọi có một ly cà phê thôi. Vậy mà ngồi nói chuyện tới tận chiều. Bữa nay anh đi ngang, thấy quán vẫn còn mở cửa. Hay là cuối tuần này, mình ghé lại ha?",
+"Chiều nay tan làm, mình ghé qua chợ mua đồ nấu cơm nha.",
+"Hồi nhỏ anh cứ tưởng, lớn lên là muốn đi đâu thì đi. Giờ á, được về nhà ăn cơm là vui rồi.",
+"Ủa, sao bữa nay em dậy sớm quá vậy? Thôi, mình cứ ngồi đây thêm một lát nữa đi.",
+"Hồi đó mỗi lần tan học, anh hay ghé quán nước ngay đầu hẻm. Mới đó mà đã gần mười năm rồi."
+];
+let pos=0,url='';
+function update(){
+ let active=false;
+ document.querySelectorAll('#names button').forEach(b=>{
+ const ok=b.dataset.n===$('seed').value && b.dataset.f===$('family').value;
+ b.classList.toggle('active',ok);b.setAttribute('aria-pressed',String(ok));active=active||ok;
+ });
+ const v=$('txt').value;
+ $('count').textContent=(v.trim().match(/\S+/g)||[]).length+' / 220 tiếng · '+v.length+' / 1.200 ký tự';
+ $('help').textContent=$('family').value==='classic'?'Dùng lại giọng Vvoice Classic với bộ chia câu mới.':active?($('family').value==='smooth'?'Bản Mượt đọc liền hơi hơn. Chọn An · Gốc để thử sắc thái miền Nam rõ hơn.':'Giọng đã có mẫu sẵn. Đổi seed cách đọc để thử cách nhả chữ khác.'):'Vvoice sẽ tự đọc thử trước khi tạo giọng này. Âm vực và vùng giọng có thể thay đổi.';
+}
+function activate(v){$('seed').value=v.seed;$('family').value=v.family;update()}
+cfg.voices.forEach(v=>{
+ const b=document.createElement('button'),title=document.createElement('b'),sub=document.createElement('small');
+ b.dataset.n=String(v.seed);b.dataset.f=v.family;title.textContent=v.name;sub.textContent=v.note+' · '+v.seed;
+ b.append(title,sub);b.onclick=()=>activate(v);$('names').append(b)
+});
+$('txt').value=samples[0];activate(cfg.voices[0]);['seed','family','txt'].forEach(id=>$(id).oninput=update);
+$('shuffle').onclick=()=>{
+ const seed=crypto.getRandomValues(new Uint32Array(1))[0];activate({seed,family:'new'});
+ $('status').textContent='Đã chọn seed '+seed+'. Bấm Tạo bản đọc để nghe.';
+};
+$('next').onclick=()=>{pos=(pos+1)%samples.length;$('txt').value=samples[pos];update()};
+$('run').onclick=async()=>{
+ const n=$('seed').valueAsNumber,k=$('take').valueAsNumber,t=$('txt').value.trim(),f=$('family').value;
+ const takes=Number($('takes').value),temp=Number($('temp').value);
+ if(![n,k].every(v=>Number.isInteger(v)&&v>=0&&v<=4294967295)||!t){$('status').textContent='Nhập đủ hai số từ 0 đến 4294967295 và nội dung cần đọc.';return}
+ if(t.split(/\s+/).length>220){$('status').textContent='Hãy chia thành đoạn ngắn hơn, tối đa 220 tiếng.';return}
+ const start=Date.now();const tick=()=>{$('status').textContent='Đang tạo giọng '+n+' trên CPU · '+Math.floor((Date.now()-start)/1000)+' giây…'};
+ $('run').disabled=true;tick();const timer=setInterval(tick,1000);$('sound').pause();$('out').hidden=true;
+ try{
+ let r=await fetch('/speak',{method:'POST',headers:{'X-Vvoice':cfg.token,'Content-Type':'application/json'},body:JSON.stringify({text:t,seed:n,reading:k,temp,family:f,takes})});
+ if(!r.ok||!(r.headers.get('content-type')||'').startsWith('audio/'))throw Error((await r.text()).slice(0,200));
+ const used=r.headers.get('X-Vvoice-Seeds').split(',');
+ if(url)URL.revokeObjectURL(url);
+ url=URL.createObjectURL(await r.blob());$('out').hidden=false;$('sound').src=$('save').href=url;
+ $('save').download='Vvoice-'+(f==='classic'?'Classic':f==='smooth'?'Muot':'Goc')+'-'+n+'-'+k+'-'+takes+'.wav';
+ $('status').textContent='Đã tạo '+used.length+' cụm trong '+((Date.now()-start)/1000).toFixed(1)+' giây.';
+ $('desc').textContent='Giọng '+n+' · Seed đã đọc '+used.join(', ');$('sound').play().catch(()=>{})
+ }catch(e){$('status').textContent=e.message}finally{clearInterval(timer);$('run').disabled=false}
+};
+</script></html>

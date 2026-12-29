@@ -1,0 +1,33 @@
+﻿id,txt,seconds,rate,hnr,p10,f0,p90,st,coverage,mode,reading,asr,wrong,mos,south
+ZA_0_1623,Sáng nay anh quên mang theo áo mưa.,2.32,3.45,12.66,116.73,133.27,153.76,4.77,0.711,A,1623,sáng nay anh quên mang theo áo mưa,0,3.39,0.0192
+ZA_1_1623,Sao em biết anh thích nghe bài này vậy?,2.56,3.52,13.51,99.17,127.63,150.48,7.22,0.611,A,1623,sao em biết anh thích nghe bài này vậy,0,4.114,0.0224
+ZA_2_1623,"Đừng vội, mình vẫn còn đủ thời gian mà.",2.64,3.41,14.96,106.27,122.63,150.33,6.0,0.719,A,1623,đừng vội mình vẫn còn đủ thời gian mà,0,3.181,0.6694
+ZA_3_1623,Cái xe đạp màu xanh ấy là quà của ba tặng anh hồi nhỏ.,4.08,3.43,12.38,95.76,119.92,153.05,8.12,0.639,A,1623,cái xe đạp màu xanh ấy là quà của ba tặng anh hồi nhỏ,0,4.079,0.9567
+ZA_4_1623,Tối nay nhà mình ăn món gì?,2.08,3.37,13.7,102.52,131.57,156.05,7.27,0.775,A,1623,tối nay nhà mình ăn món gì,0,3.622,0.0249
+ZA_5_1623,"Ngoài sân, mấy đứa nhỏ đang rủ nhau chơi đá banh.",3.36,3.27,13.4,102.09,135.2,164.11,8.22,0.735,A,1623,ngoài sân mấy đứa nhỏ đang rủ nhau chơi đá banh,0,3.841,0.0481
+ZA_6_1623,"Hôm qua anh ghé tiệm sách, tình cờ gặp lại một người bạn cũ.",4.24,3.3,14.46,99.77,115.9,152.97,7.4,0.636,A,1623,hôm qua anh ghé tiệm sách tình cờ gặp lại một người bạn cũ,0,3.566,0.9438
+ZA_7_1623,Chừng nào tới nơi thì nhắn cho anh một tiếng nha.,2.8,3.93,13.39,100.92,131.6,154.89,7.42,0.754,A,1623,chừng nào tới nơi thì nhắn cho anh một tiếng nha,0,3.672,0.0108
+ZO_0_1623,Sáng nay anh quên mang theo áo mưa.,1.84,4.35,13.31,99.51,104.49,124.29,3.85,0.778,O,1623,sáng nay anh quên mang theo áo mưa,0,2.987,0.6981
+ZO_1_1623,Sao em biết anh thích nghe bài này vậy?,2.0,4.5,11.17,91.05,108.49,128.94,6.02,0.607,O,1623,sao em biết anh thích nghe bài này vậy,0,2.733,0.2256
+ZO_2_1623,"Đừng vội, mình vẫn còn đủ thời gian mà.",2.48,3.63,12.43,96.79,108.33,125.91,4.55,0.664,O,1623,đừng vội mình vẫn còn đủ thời gian mà,0,2.795,0.9949
+ZO_3_1623,Cái xe đạp màu xanh ấy là quà của ba tặng anh hồi nhỏ.,3.76,3.72,13.02,94.36,108.22,140.31,6.87,0.642,O,1623,cái xe đạp màu xanh ấy là quà của ba tặng anh hồi nhỏ,0,2.71,0.265
+ZO_4_1623,Tối nay nhà mình ăn món gì?,1.92,3.65,14.12,102.29,122.72,147.72,6.36,0.739,O,1623,tối nay nhà mình ăn món gì,0,2.451,0.9949
+ZO_5_1623,"Ngoài sân, mấy đứa nhỏ đang rủ nhau chơi đá banh.",2.88,3.82,12.19,95.55,114.67,138.18,6.39,0.771,O,1623,ngoài sân mấy đứa nhỏ đang rủ nhau chơi đá banh,0,2.354,0.9949
+ZO_6_1623,"Hôm qua anh ghé tiệm sách, tình cờ gặp lại một người bạn cũ.",3.6,3.89,12.14,91.27,99.73,133.53,6.59,0.612,O,1623,hôm qua anh ghé tiệm sách tình cờ gặp lại một người bạn cũ,0,3.06,0.9946
+ZO_7_1623,Chừng nào tới nơi thì nhắn cho anh một tiếng nha.,2.48,4.44,13.45,98.29,118.21,142.01,6.37,0.693,O,1623,chừng nào tới nơi thì nhắn cho anh một tiếng nha,0,2.079,0.9944
+ZR_0_1623,Sáng nay anh quên mang theo áo mưa.,2.4,3.33,13.29,114.03,129.55,151.38,4.9,0.682,R,1623,sáng nay anh quên mang theo áo mưa,0,2.937,0.0765
+ZR_1_1623,Sao em biết anh thích nghe bài này vậy?,3.04,2.96,10.26,98.61,137.72,157.98,8.16,0.537,R,1623,sao em biết anh thích nghe bài này vậy,0,3.2,0.2999
+ZR_2_1623,"Đừng vội, mình vẫn còn đủ thời gian mà.",2.64,3.41,13.26,109.77,134.4,157.55,6.25,0.812,R,1623,đừng vội mình vẫn còn đủ thời gian mà,0,2.825,0.9942
+ZR_3_1623,Cái xe đạp màu xanh ấy là quà của ba tặng anh hồi nhỏ.,4.0,3.5,11.67,104.56,126.28,151.63,6.43,0.664,R,1623,cái xe đạp màu xanh ấy là quà của ba tặng anh hồi nhỏ,0,2.835,0.9945
+ZR_4_1623,Tối nay nhà mình ăn món gì?,2.24,3.12,11.8,109.47,132.31,151.26,5.6,0.791,R,1623,tối nay nhà mừng ăn món gì,1,2.728,0.9921
+ZR_5_1623,"Ngoài sân, mấy đứa nhỏ đang rủ nhau chơi đá banh.",3.6,3.06,9.48,109.6,138.95,157.75,6.31,0.593,R,1623,ngoài sân mấy đứa nhỏ đang rủ nhau chơi đá banh,0,2.668,0.0389
+ZR_6_1623,"Hôm qua anh ghé tiệm sách, tình cờ gặp lại một người bạn cũ.",4.24,3.3,11.45,98.52,116.9,158.08,8.19,0.624,R,1623,hôm qua anh ghé tiệm sách tình cờ gặp lại một người bạn cũ,0,3.191,0.9948
+ZR_7_1623,Chừng nào tới nơi thì nhắn cho anh một tiếng nha.,2.88,3.82,13.79,111.82,133.9,158.94,6.09,0.803,R,1623,chừng nào tới nơi thì nhẵn cho anh một tiếng nha,1,2.481,0.5844
+ZS_0_1623,Sáng nay anh quên mang theo áo mưa.,2.56,3.12,12.97,114.25,145.6,155.93,5.38,0.71,S,1623,sáng nay anh quên mang theo áo mưa,0,2.732,0.6172
+ZS_1_1623,Sao em biết anh thích nghe bài này vậy?,2.64,3.41,11.03,94.22,130.44,154.01,8.51,0.635,S,1623,sao em biết anh thích nghe bài này vậy,0,3.21,0.76
+ZS_2_1623,"Đừng vội, mình vẫn còn đủ thời gian mà.",3.04,2.96,13.77,107.54,130.9,146.57,5.36,0.793,S,1623,đừng vội mình vẫn còn đủ thời gian mà,0,2.691,0.9926
+ZS_3_1623,Cái xe đạp màu xanh ấy là quà của ba tặng anh hồi nhỏ.,4.0,3.5,10.61,95.4,121.5,167.19,9.71,0.702,S,1623,cái xe đạp màu xanh ấy là quà của ba tặng anh hồi nhỏ,0,2.591,0.9875
+ZS_4_1623,Tối nay nhà mình ăn món gì?,2.16,3.24,12.83,96.87,136.58,165.84,9.31,0.736,S,1623,tối nay nhà mình ăn món gì,0,3.29,0.9537
+ZS_5_1623,"Ngoài sân, mấy đứa nhỏ đang rủ nhau chơi đá banh.",3.36,3.27,11.58,95.09,128.43,160.55,9.07,0.717,S,1623,ngoài sân mấy đứa nhỏ đang rủ nhau chơi đá banh,0,2.787,0.6578
+ZS_6_1623,"Hôm qua anh ghé tiệm sách, tình cờ gặp lại một người bạn cũ.",4.32,3.24,10.46,90.91,117.2,161.21,9.92,0.598,S,1623,hôm qua anh ghé tiệm sách tình cờ gặp lại một người bạn cũ,0,3.236,0.068
+ZS_7_1623,Chừng nào tới nơi thì nhắn cho anh một tiếng nha.,2.88,3.82,11.87,103.3,133.78,158.38,7.4,0.718,S,1623,chừng nào tới nơi thì nhắn cho anh một tiếng nha,0,2.977,0.9635

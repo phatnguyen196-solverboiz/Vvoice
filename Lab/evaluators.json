@@ -1,0 +1,18 @@
+[
+  {
+    "repo": "Wespeaker/wespeaker-voxceleb-resnet34-LM",
+    "revision": "f0c48c298fd835726c27956a5d617bad7115627e"
+  },
+  {
+    "repo": "hynt/Zipformer-30M-RNNT-6000h",
+    "revision": "ad6f873b5f5b6ed083821253a88d81afed2505c4"
+  },
+  {
+    "repo": "thangquang09/wav2vec2-base-vi-accent-classification",
+    "revision": "5fad80e3c5cb67dd0e9880a63868de39aab00069"
+  },
+  {
+    "repo": "OpenVoiceOS-Model-Exports/utmos-onnx",
+    "revision": "417c324a2fbdaea0ed5db3c719ff108e18b8f019"
+  }
+]

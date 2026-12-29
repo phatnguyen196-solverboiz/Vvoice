@@ -1,0 +1,25 @@
+VieNeu-TTS
+Copyright 2025-2026 Pham Nguyen Ngoc Bao
+
+This product includes software and models developed by
+Pham Nguyen Ngoc Bao (https://github.com/pnnbao97/VieNeu-TTS).
+
+VieNeu v3 Turbo ONNX INT8 + speaker encoder
+https://huggingface.co/pnnbao-ump/VieNeu-TTS-v3-Turbo
+VieNeu SDK 3.9.2, including the preset file
+https://pypi.org/project/vieneu/3.9.2/
+MOSS-Audio-Tokenizer-Nano-ONNX decoder, OpenMOSS-Team
+https://huggingface.co/OpenMOSS-Team/MOSS-Audio-Tokenizer-Nano-ONNX
+The Windows package and downloader use unmodified model files.
+See models.json for revisions and checksums. Model license: licenses/Apache-2.0.txt.
+The optional Windows bundle includes Python 3.12.10 x86-64 from python.org.
+The python312._pth file was updated to add local modules. See runtime/LICENSE.txt.
+The bundled packages retain their own metadata and licenses under runtime/Lib/site-packages.
+Local application, experiment scripts, generated vectors and readings are separate from upstream.
+
+Vvoice includes revised versions of vvoice.py, index.html, freevoice.py, names.json
+and CHAY.cmd, plus new synthetic profiles, experiments, examples and application code.
+Vvoice Classic source documentation is retained as docs/VVOICE-CLASSIC.md. The VieNeu SDK, ONNX
+graphs, codec weights, and speaker encoder are unmodified. No recordings from
+third parties are needed to generate the new profiles. The speaker, ASR, quality
+and regional evaluation models listed under Lab are not redistributed as evaluators.

@@ -1,0 +1,36 @@
+<!doctype html><html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vvoice · Nghe thử hai giọng</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#efefe8;color:#163a32;font:16px/1.55 "Segoe UI",sans-serif}main{width:min(94%,700px);margin:5vh auto}header,.flex{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}header{padding:5px 0 24px;font-weight:600}small{font-size:13px}section{border-radius:20px;padding:clamp(20px,4vw,38px);background:#fffffb;border:1px solid #d8dfd7}h1{font:500 clamp(26px,4.6vw,36px)/1.24 Georgia,serif;margin:0}p{color:#52665e}progress{accent-color:#265947;width:100%;height:8px}blockquote{margin:22px 0;padding:15px 20px;font-size:19px;background:#eff5eb;border-left:3px solid #43836a}label{display:flex;align-items:center;gap:18px;margin:14px 0;font-size:20px;font-weight:600}audio{flex:1;width:80%}button{cursor:pointer;color:#fff;background:#1d5144;border:1px solid #1d5144;padding:14px 17px;border-radius:12px;font-weight:600;font-size:15px}button[disabled]{opacity:.44;cursor:default}button.alt{background:transparent;color:#1d5144}button:hover:enabled{background:#34765e;color:white}.flex button{flex:1}footer{font-size:13px;color:#4d645b;padding:17px 0}li{margin-bottom:12px}
+</style>
+<main><header><b>Vvoice</b><small>NGHE THỬ HAI GIỌNG</small></header>
+<section id="trial"><div class="flex"><small id="step"></small><small>Thứ tự A và B được xáo trộn</small></div>
+<progress max="8" id="bar"></progress><h1>Giọng nào nghe tự nhiên hơn?</h1>
+<blockquote id="phrase"></blockquote>
+<label>A<audio controls id="a"></audio></label><label>B<audio controls id="b"></audio></label>
+<p>Nghe cả hai bản. Chú ý cách nối chữ, chỗ lấy hơi và cách kết câu. Bạn có thể nghe lại trước khi chọn.</p>
+<div class="flex"><button data-choice="0">Chọn A</button><button class="alt" data-choice="2">Ngang nhau</button><button data-choice="1">Chọn B</button></div>
+</section>
+<section id="done" hidden><h1>Kết quả của bạn</h1><p id="score"></p><ol id="detail"></ol><button id="reset">Nghe lại từ đầu</button></section>
+<footer>Bài nghe chạy trên máy bạn. Kết quả chỉ hiển thị trong lần mở này.</footer></main>
+<script>
+const texts=["Sáng nay anh quên mang theo áo mưa.", "Sao em biết anh thích nghe bài này vậy?", "Đừng vội, mình vẫn còn đủ thời gian mà.", "Cái xe đạp màu xanh ấy là quà của ba tặng anh hồi nhỏ.", "Tối nay nhà mình ăn món gì?", "Ngoài sân, mấy đứa nhỏ đang rủ nhau chơi đá banh.", "Hôm qua anh ghé tiệm sách, tình cờ gặp lại một người bạn cũ.", "Chừng nào tới nơi thì nhắn cho anh một tiếng nha."], $=s=>document.getElementById(s), players=[$('a'),$('b')], buttons=document.querySelectorAll('[data-choice]');
+const names=['Vvoice Classic · 7149','An · Mượt','Ngang nhau'];
+let results=[],order,heard;
+function next(){
+ let i=results.length;
+ if(i===8){
+  $('trial').hidden=true;$('done').hidden=false;
+  $('score').textContent=names.map((n,k)=>n+' ('+results.filter(x=>x===k).length+'/8)').join('  ·  ');
+  results.forEach((r,k)=>{const li=document.createElement('li');li.textContent=texts[k]+' — '+names[r];$('detail').append(li)});return
+ }
+ $('step').textContent='Câu '+(i+1)+' / 8';$('bar').value=i;$('phrase').textContent=texts[i];
+ order=Math.random()<.5?[1,0]:[0,1];heard=[false,false];
+ buttons.forEach(b=>b.disabled=true);
+ players.forEach((p,k)=>{p.src='Audio/AB/Z'+['O','A'][order[k]]+'_'+i+'_1623.wav';
+ p.onplay=()=>players[1-k].pause();
+ p.onended=()=>{heard[k]=true;if(heard.every(Boolean))buttons.forEach(b=>b.disabled=false)}});
+}
+buttons.forEach(b=>b.onclick=()=>{players.forEach(p=>p.pause());results.push(order[+b.dataset.choice]??2);next()});
+$('reset').onclick=()=>location.reload();next()
+</script></html>
