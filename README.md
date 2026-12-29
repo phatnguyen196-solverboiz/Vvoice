@@ -2,19 +2,7 @@
 
 Tạo giọng đọc tiếng Việt từ một con số. Chọn **seed giọng** để giữ màu giọng, đổi **seed cách đọc** để thử nhịp kể khác. Vvoice chạy trên CPU, không cần thu giọng mẫu và xuất WAV mono 48 kHz, 24 bit.
 
-[Nghe Vvoice Classic và An trên cùng hai câu](Audio/Vvoice-So-Sanh.wav) · [Cách sử dụng](DOC-TRUOC.md) · [Kết quả thử nghiệm](docs/NGHIEN-CUU.md)
-
-## Nghe thử
-
-Thử nghe An kể chuyện quán cà phê ở cả hai bản. Để ý khoảng nghỉ sau câu hỏi đầu tiên và cách giọng hạ xuống cuối câu.
-
-| Bản đọc | Seed giọng | Điểm để nghe |
-| --- | ---: | --- |
-| [An · Mượt](Audio/Vvoice-An.wav) | 93559 | Nhịp kể liền hơi |
-| [An · Gốc](Audio/Vvoice-An-Goc.wav) | 93559 | Ngắt rõ hơn, cùng vector giọng với bản Mượt |
-| [Lâm](Audio/Vvoice-Lam.wav) | 93535 | Chất trầm, nhịp đều |
-
-Muốn tự chấm mà chưa biết tên giọng, tải dự án về và mở **[NGHE-THU.html](NGHE-THU.html)** trong trình duyệt. Bài nghe xáo trộn thứ tự của An · Mượt và Vvoice Classic 7149 trên 8 câu. Chỉ cần giữ thư mục `Audio` bên cạnh tệp HTML. Bạn có thể nghe ngay mà không cần cài Python.
+[Cách sử dụng](DOC-TRUOC.md) · [Kết quả thử nghiệm](docs/NGHIEN-CUU.md)
 
 <details>
 <summary>Xem giao diện tạo giọng</summary>
